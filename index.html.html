@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <title>Latihan Web</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+    body {
+            margin: auto;
+            width: 1200px;
+            font-family: 'Arial';
+            font-size: 12pt;
+            color: #333444;
+            background-color: rgb(108, 32, 32);
+        }
+         @media only screen and (max-width: 576px){
+            body{
+                width :576px
+            }
+        }
+         @media only screen and (max-width:577px){
+            body{
+                width : 1280px;
+            }
+        }
+        .div{
+            background-color: #cf8d8d;
+            color: rgb(90, 79, 79);
+            padding: 25px;
+            text-align: center;
+}
+
+        h1 {
+            background-color: transparent;
+            color: rgb(24, 22, 22);
+            margin: 0;
+            padding: 10px;
+}
+        
+        .kepala {
+            background-color: antiquewhite;
+            text-align: center;
+            color: black;
+            padding: 10 px;
+            margin-top: auto;
+        }
+        .kepala{
+            font-size: 32px;
+        }
+
+        .menu {
+            background-color: rgb(206, 181, 149);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .menu ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            gap: 30px;
+        }
+        .menu ul li {
+            display: inline-block;
+        }
+
+        .menu a {
+            color: #7b2525;
+            padding: 10px 15px;
+        }
+
+        .menu a:hover {
+            color: #7b2525;
+            padding: 10px;
+        }
+
+         @media only screen and (max-width: 576px){
+            body{
+                width :576px
+            }
+        }
+         @media only screen and (max-width:577px){
+            body{
+                width : 1280px;
+            }
+        }
+         .container {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            align-items: stretch;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .samping {
+            background-color: aliceblue;
+            color: #7b2525;
+            width: 30%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .samping .profil {
+           width: 60%;
+        }
+       
+
+        .samping h3 {
+            background-color: beige;
+            color: #7b2525;
+            padding: 10px;
+           
+        }
+
+        .tengah {
+            flex: 1;
+            background-color: beige;
+            border-radius: 8px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+       
+        .kaki {
+            color: beige;
+            font-size: 16px;
+        }
+</style>
+    <body>
+        <div class="kepala">
+            <h1>Profil Pribadi</h1>
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Profil</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">Porto</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </div>
+
+        <div class="container">
+        <div class="samping">
+            <h3>Tentang Penulis</h3>
+            <img src="profil.jpg"
+             class="profil">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque nisi in eaque culpa ratione? Magni repellat fugiat fugit nulla doloribus dolorum ab deserunt quo exercitationem aperiam ad neque, sint quia.</p>
+        </div>
+
+        <div class="tengah">
+            <h3>Konten</h3>
+        </div>
+        </div>
+
+        <div class="kaki">
+            <h3>2026 Profil Pribadi Latihan desain web</h3>
+        </div>
+    </body>
+</html>
